@@ -1,7 +1,7 @@
 
 ## Week N (date)
-- Hours: 12 / 8.5
-- Done: Made bug fixes and improvements based on feedback, Setup Project and Credentials Gmail API access, learn EZGmail module, mplement Gmail API access in script to download journal documents
+- Hours: 12 / 10
+- Done: Made bug fixes and improvements based on feedback, Setup Project and Credentials Gmail API access, learn EZGmail module, Implement Gmail API access in script to download journal documents, implement email log functionality.
 - Exit criteria: end-to-end Python automation, WordPress upload working
 - Energy (1-5):
 - Stuck on:
