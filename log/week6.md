@@ -6,7 +6,7 @@
 - Energy (1-5): 5
 - Stuck on: N/A
 - Next week's 3 commitments:
-- Shipped (every 2-3 weeks): [Journal Automation repo](https://github.com/jasclarke/journal-automation) [script file in repo](https://github.com/jasclarke/journal-automation/blob/main/automate_journal.py)p
+- Shipped (every 2-3 weeks): [Journal Automation repo](https://github.com/jasclarke/journal-automation) [script file in repo](https://github.com/jasclarke/journal-automation/blob/main/automate_journal.py)
 
 ## Weekly Review
 1. Did you do what you committed to?
