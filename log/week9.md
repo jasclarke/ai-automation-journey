@@ -1,6 +1,6 @@
 
 ## Week N (date)
-- Hours: 12 / 2
+- Hours: 12 / 4
 - Done: Correct bug fixes and implement feedback
 - Exit criteria: checked off this week
 - Energy (1-5):
